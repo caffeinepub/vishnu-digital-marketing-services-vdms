@@ -1,0 +1,106 @@
+{
+  "kind": "build_request",
+  "title": "Add VDMS Service Pricing section with INR pricing cards",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-20",
+      "text": "Create a new single-page section titled “Service Pricing” that presents VDMS service prices in Indian Rupees (₹) using modern pricing cards/tables, a clean layout, and a fully mobile-friendly responsive design.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "Create a professional “Service Pricing” section... The section should display pricing in Indian Rupees (₹) with modern pricing cards, clean layout, and mobile-friendly design."
+        ]
+      },
+      "acceptanceCriteria": [
+        "A new “Service Pricing” section is visible on the page with a clear section heading in English.",
+        "All prices are displayed with the ₹ symbol and formatted consistently (e.g., ₹3,000).",
+        "The layout uses modern card/table styling consistent with the existing blue/orange theme and works well on mobile (single-column) and desktop (multi-column).",
+        "No horizontal scrolling occurs on common mobile widths (e.g., 360px)."
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "text": "In the “Service Pricing” section, render the following categories and line items exactly (service name + price + billing qualifier where provided):\n\n1) Social Media Marketing\n- Facebook Page Management – ₹3,000/month\n- Instagram Page Management – ₹3,000/month\n- Facebook + Instagram Combo – ₹5,000/month\n- Content Creation (10 Posts) – ₹2,000/month\n\n2) Paid Advertising\n- Facebook Ads Setup – ₹1,500 (One Time)\n- Facebook Ads Management – ₹3,000/month\n- Google Ads Setup – ₹2,000 (One Time)\n- Google Ads Management – ₹4,000/month\n\n3) Website Services\n- Basic Business Website – ₹7,000\n- Professional Website – ₹12,000\n- Landing Page – ₹3,000\n- E-commerce Website – ₹20,000 Starting\n\n4) SEO Services\n- Basic SEO – ₹5,000/month\n- Standard SEO – ₹8,000/month\n- Advanced SEO – ₹12,000/month\n- Local SEO – ₹3,000/month\n\n5) Lead Generation\n- Facebook Lead Campaign – ₹3,500/month\n- WhatsApp Lead Campaign – ₹4,000/month\n- Call Lead Campaign – ₹5,000/month\n\n6) Branding & Design\n- Logo Design – ₹1,500\n- Social Media Post Design – ₹1,200 (10 Posts)\n- Banner Design – ₹500 per design",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "Include the following service prices: ... Use modern pricing tables, icons, blue-orange color theme, and highlight “Best Value” packages."
+        ]
+      },
+      "acceptanceCriteria": [
+        "All 6 categories are present as distinct groupings in the UI.",
+        "Each listed line item appears with the exact service name text and the exact price text/qualifier as provided (including “/month”, “(One Time)”, “Starting”, and “per design”).",
+        "No additional services/prices are added and none are omitted."
+      ]
+    },
+    {
+      "id": "REQ-22",
+      "text": "Add appropriate icons to the pricing UI (category-level icons and/or per-line icons) using the existing icon approach (e.g., lucide-react) and style them to match the existing blue/orange theme (primary/secondary).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "Use modern pricing tables, icons, blue-orange color theme..."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each category (or each pricing card/table) includes a visible icon.",
+        "Icons use theme colors (primary/secondary) consistent with the rest of the site."
+      ]
+    },
+    {
+      "id": "REQ-23",
+      "text": "Visually highlight “Best Value” packages within the Service Pricing section using a clear badge/label that says “Best Value” and a stronger visual treatment (e.g., accent border/background) while keeping the overall design professional.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "...and highlight “Best Value” packages."
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least one pricing option is clearly marked with a “Best Value” badge.",
+        "The “Best Value” styling is visually distinct but consistent with the site theme and remains readable in both light and dark modes if supported by the site."
+      ]
+    },
+    {
+      "id": "REQ-24",
+      "text": "Integrate the new “Service Pricing” section into the existing single-page flow by adding a dedicated React section component (e.g., in the same sections folder) and rendering it from the main page composition so it appears after the existing Services section and before the next section in the current flow.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The Service Pricing section appears on the live page directly after the Services section without breaking existing sections.",
+        "The page builds successfully with no TypeScript errors."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit any files under frontend/src/components/ui (compose existing UI components instead).",
+    "Do not modify files listed as immutable in SYSTEM_CONTEXT (e.g., frontend/src/main.tsx, frontend/src/hooks/useActor.ts, frontend/src/hooks/useInternetIdentity.ts).",
+    "Keep the application as a single-page layout; do not introduce routing."
+  ],
+  "nonGoals": [
+    "Do not add payment processing, checkout, or subscriptions.",
+    "Do not add backend changes or persist pricing data in the canister for this request.",
+    "Do not change existing contact form behavior or Internet Identity behavior."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

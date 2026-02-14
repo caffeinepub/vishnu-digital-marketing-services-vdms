@@ -1,2 +1,3 @@
-# vishnu-digital-marketing-services-vdms
-Exported from Caffeine project: Vishnu Digital Marketing Services (VDMS)
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

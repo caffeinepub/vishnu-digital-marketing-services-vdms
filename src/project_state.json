@@ -1,0 +1,230 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 9,
+  "summary": "Build a clean, modern, mobile-friendly business website for Vishnu Digital Marketing Services (VDMS) with a blue/orange theme and standard marketing sections, plus a new “Service Pricing” section with INR (₹) pricing cards.",
+  "architectural_notes": [
+    "Site should be mobile-friendly (responsive) and optimized for fast loading performance."
+  ],
+  "known_issues": [
+    "Deployment is failing with an unspecified deployment error; needs investigation and fix to successfully build and deploy."
+  ],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-build-a-single-page-modern-professional-mobile-friendly-homepage-for-vishnu-digital-marketing-services-vdms-with-a-clean-blue-and-orange-visual-theme-and-business-focused-layout",
+      "title": "Build a single-page, modern, professional, mobile-friendly homepage for “Vishnu Digital Marketing Services (VDMS)” with a clean blue-and-orange visual theme and business-focused layout.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-sticky-top-header-that-includes-the-vdms-company-logo-on-the-left-and-simple-navigation-links-that-scroll-to-sections-home-about-services-why-choose-us-contact",
+      "title": "Implement a sticky/top header that includes the VDMS company logo on the left and simple navigation links that scroll to sections: Home, About, Services, Why Choose Us, Contact.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-hero-section-with-the-tagline-grow-your-business-with-smart-digital-marketing-and-a-primary-call-to-action-button-labeled-get-free-consultation",
+      "title": "Create the Hero section with the tagline “Grow Your Business with Smart Digital Marketing” and a primary call-to-action button labeled “Get Free Consultation”.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-section-containing-a-concise-english-introduction-describing-vdms-as-a-digital-marketing-service-provider-that-helps-businesses-grow-online",
+      "title": "Create an About section containing a concise English introduction describing VDMS as a digital marketing service provider that helps businesses grow online.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-services-section-that-lists-these-services-exactly-social-media-marketing-facebook-instagram-ads-website-design-lead-generation-seo-services",
+      "title": "Create a Services section that lists these services exactly: Social Media Marketing; Facebook & Instagram Ads; Website Design; Lead Generation; SEO Services.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-why-choose-us-section-that-lists-the-following-points-exactly-experienced-team-affordable-pricing-fast-results-customer-support",
+      "title": "Create a “Why Choose Us” section that lists the following points exactly: Experienced Team; Affordable Pricing; Fast Results; Customer Support.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-section-that-displays-the-phone-number-7903510846-and-email-vdms-online-gmail-com-and-includes-a-contact-form-for-users-to-submit-inquiries",
+      "title": "Create a Contact section that displays the phone number “7903510846” and email “vdms.online@gmail.com”, and includes a contact form for users to submit inquiries.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-footer-that-includes-the-company-name-vishnu-digital-marketing-services-vdms-social-media-icons-and-a-copyright-line",
+      "title": "Create a Footer that includes: the company name “Vishnu Digital Marketing Services (VDMS)”, social media icons, and a copyright line.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-website-is-fast-loading-and-optimized-for-a-simple-marketing-landing-page-minimal-heavy-assets-optimized-layout-and-efficient-rendering",
+      "title": "Ensure the website is fast-loading and optimized for a simple marketing landing page (minimal heavy assets, optimized layout, and efficient rendering).",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-include-a-clean-modern-vdms-logo-image-asset-and-use-it-in-the-header-and-optionally-as-a-subtle-favicon-style-mark-store-the-generated-image-under-frontend-public-assets-generated",
+      "title": "Generate and include a clean, modern VDMS logo image asset and use it in the header (and optionally as a subtle favicon-style mark). Store the generated image under frontend/public/assets/generated.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-primary-site-navigation-to-include-exactly-these-items-labels-and-section-anchors-home-home-about-us-about-services-services-portfolio-work-portfolio-contact-us-contact-remove-why-choose-us-from-the-header-navigation",
+      "title": "Update the primary site navigation to include exactly these items (labels and section anchors): Home (#home), About Us (#about), Services (#services), Portfolio / Work (#portfolio), Contact Us (#contact). Remove “Why Choose Us” from the Header navigation.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-new-portfolio-work-section-to-the-single-page-layout-to-showcase-completed-projects-with-section-id-portfolio-and-english-user-facing-copy",
+      "title": "Add a new “Portfolio / Work” section to the single-page layout to showcase completed projects, with section id=\"portfolio\" and English user-facing copy.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-insert-the-new-portfolio-work-section-into-the-existing-single-page-flow-between-the-services-section-and-the-contact-section-keeping-the-rest-of-the-sections-intact",
+      "title": "Insert the new “Portfolio / Work” section into the existing single-page flow between the Services section and the Contact section, keeping the rest of the sections intact.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-footer-quick-links-to-match-the-updated-primary-navigation-home-about-us-services-portfolio-work-contact-us-with-correct-anchors-home-about-services-portfolio-contact",
+      "title": "Update footer “Quick Links” to match the updated primary navigation: Home, About Us, Services, Portfolio / Work, Contact Us (with correct anchors #home, #about, #services, #portfolio, #contact).",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-section-headings-align-with-the-requested-page-names-by-using-about-us-for-the-about-section-heading-and-contact-us-for-the-contact-section-heading-english-user-facing-text",
+      "title": "Ensure section headings align with the requested page names by using “About Us” for the About section heading and “Contact Us” for the Contact section heading (English user-facing text).",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-investigate-and-fix-the-current-deployment-failure-so-the-project-builds-and-deploys-successfully-without-errors",
+      "title": "Investigate and fix the current deployment failure so the project builds and deploys successfully without errors.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-frontend-build-time-environment-variable-usage-causing-deployment-build-failures-by-removing-node-only-process-env-usage-and-switching-to-the-project-s-supported-configuration-approach-e-g-vite-compatible-env-access-and-or-values-returned-by-loadconfig-while-preserving-existing-internet-identity-login-behavior",
+      "title": "Fix the frontend build-time environment variable usage causing deployment/build failures by removing Node-only `process.env` usage and switching to the project’s supported configuration approach (e.g., Vite-compatible env access and/or values returned by loadConfig), while preserving existing Internet Identity login behavior.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-new-single-page-section-titled-service-pricing-that-presents-vdms-service-prices-in-indian-rupees-using-modern-pricing-cards-tables-a-clean-layout-and-a-fully-mobile-friendly-responsive-design",
+      "title": "Create a new single-page section titled “Service Pricing” that presents VDMS service prices in Indian Rupees (₹) using modern pricing cards/tables, a clean layout, and a fully mobile-friendly responsive design.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-the-service-pricing-section-render-the-following-categories-and-line-items-exactly-service-name-price-billing-qualifier-where-provided-1-social-media-marketing-facebook-page-management-3-000-month-instagram-page-management-3-000-month-facebook-instagram-combo-5-000-month-content-creation-10-posts-2-000-month-2-paid-advertising-facebook-ads-setup-1-500-one-time-facebook-ads-management-3-000-month-google-ads-setup-2-000-one-time-google-ads-management-4-000-month-3-website-services-basic-business-website-7-000-professional-website-12-000-landing-page-3-000-e-commerce-website-20-000-starting-4-seo-services-basic-seo-5-000-month-standard-seo-8-000-month-advanced-seo-12-000-month-local-seo-3-000-month-5-lead-generation-facebook-lead-campaign-3-500-month-whatsapp-lead-campaign-4-000-month-call-lead-campaign-5-000-month-6-branding-design-logo-design-1-500-social-media-post-design-1-200-10-posts-banner-design-500-per-design",
+      "title": "In the “Service Pricing” section, render the following categories and line items exactly (service name + price + billing qualifier where provided):\n\n1) Social Media Marketing\n- Facebook Page Management – ₹3,000/month\n- Instagram Page Management – ₹3,000/month\n- Facebook + Instagram Combo – ₹5,000/month\n- Content Creation (10 Posts) – ₹2,000/month\n\n2) Paid Advertising\n- Facebook Ads Setup – ₹1,500 (One Time)\n- Facebook Ads Management – ₹3,000/month\n- Google Ads Setup – ₹2,000 (One Time)\n- Google Ads Management – ₹4,000/month\n\n3) Website Services\n- Basic Business Website – ₹7,000\n- Professional Website – ₹12,000\n- Landing Page – ₹3,000\n- E-commerce Website – ₹20,000 Starting\n\n4) SEO Services\n- Basic SEO – ₹5,000/month\n- Standard SEO – ₹8,000/month\n- Advanced SEO – ₹12,000/month\n- Local SEO – ₹3,000/month\n\n5) Lead Generation\n- Facebook Lead Campaign – ₹3,500/month\n- WhatsApp Lead Campaign – ₹4,000/month\n- Call Lead Campaign – ₹5,000/month\n\n6) Branding & Design\n- Logo Design – ₹1,500\n- Social Media Post Design – ₹1,200 (10 Posts)\n- Banner Design – ₹500 per design",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-appropriate-icons-to-the-pricing-ui-category-level-icons-and-or-per-line-icons-using-the-existing-icon-approach-e-g-lucide-react-and-style-them-to-match-the-existing-blue-orange-theme-primary-secondary",
+      "title": "Add appropriate icons to the pricing UI (category-level icons and/or per-line icons) using the existing icon approach (e.g., lucide-react) and style them to match the existing blue/orange theme (primary/secondary).",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-visually-highlight-best-value-packages-within-the-service-pricing-section-using-a-clear-badge-label-that-says-best-value-and-a-stronger-visual-treatment-e-g-accent-border-background-while-keeping-the-overall-design-professional",
+      "title": "Visually highlight “Best Value” packages within the Service Pricing section using a clear badge/label that says “Best Value” and a stronger visual treatment (e.g., accent border/background) while keeping the overall design professional.",
+      "reqIds": [
+        "REQ-23"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-integrate-the-new-service-pricing-section-into-the-existing-single-page-flow-by-adding-a-dedicated-react-section-component-e-g-in-the-same-sections-folder-and-rendering-it-from-the-main-page-composition-so-it-appears-after-the-existing-services-section-and-before-the-next-section-in-the-current-flow",
+      "title": "Integrate the new “Service Pricing” section into the existing single-page flow by adding a dedicated React section component (e.g., in the same sections folder) and rendering it from the main page composition so it appears after the existing Services section and before the next section in the current flow.",
+      "reqIds": [
+        "REQ-24"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create VDMS modern professional website (blue/orange theme) with homepage sections: hero (logo, tagline, CTA), about, services list, why choose us, contact info + form, and footer; ensure mobile-friendly and fast-loading.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Implement backend support to receive and persist contact form submissions in the single Motoko actor, and expose query methods suitable for verifying submissions during development/testing.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Add a “Portfolio / Work” section/page to showcase VDMS completed projects (aapke kiye hue projects) and include it in site navigation.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Fix Motoko backend compilation issues in backend/main.mo by using valid mo:core/Map APIs and correct data-structure mutability, ensuring inquiries can be inserted and queried as intended.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Add a professional “Service Pricing” section showing VDMS service prices in Indian Rupees (₹) using modern, mobile-friendly pricing cards/tables with icons, blue-orange theme, and a highlighted “Best Value” package.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Vishnu Digital Marketing Services (VDMS)",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

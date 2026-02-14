@@ -1,0 +1,88 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-14T13:39:44.879Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 5,
+    "implemented": 5,
+    "items": [
+      {
+        "id": "REQ-20",
+        "summary": "Create a new single-page section titled “Service Pricing” that presents VDMS service prices in Indian Rupees (₹) using modern pricing cards/tables, a clean layout, and a fully mobile-friendly responsive design.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/sections/ServicePricingSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/sections/ServicePricingSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-21",
+        "summary": "In the “Service Pricing” section, render the following categories and line items exactly (service name + price + billing qualifier where provided):\n\n1) Social Media Marketing\n- Facebook Page Management – ₹3,000/month\n- Instagram Page Management – ₹3,000/month\n- Facebook + Instagram Combo – ₹5,000/month\n- Content Creation (10 Posts) – ₹2,000/month\n\n2) Paid Advertising\n- Facebook Ads Setup – ₹1,500 (One Time)\n- Facebook Ads Management – ₹3,000/month\n- Google Ads Setup – ₹2,000 (One Time)\n- Google Ads Management – ₹4,000/month\n\n3) Website Services\n- Basic Business Website – ₹7,000\n- Professional Website – ₹12,000\n- Landing Page – ₹3,000\n- E-commerce Website – ₹20,000 Starting\n\n4) SEO Services\n- Basic SEO – ₹5,000/month\n- Standard SEO – ₹8,000/month\n- Advanced SEO – ₹12,000/month\n- Local SEO – ₹3,000/month\n\n5) Lead Generation\n- Facebook Lead Campaign – ₹3,500/month\n- WhatsApp Lead Campaign – ₹4,000/month\n- Call Lead Campaign – ₹5,000/month\n\n6) Branding & Design\n- Logo Design – ₹1,500\n- Social Media Post Design – ₹1,200 (10 Posts)\n- Banner Design – ₹500 per design",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/sections/ServicePricingSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/sections/ServicePricingSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-22",
+        "summary": "Add appropriate icons to the pricing UI (category-level icons and/or per-line icons) using the existing icon approach (e.g., lucide-react) and style them to match the existing blue/orange theme (primary/secondary).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/sections/ServicePricingSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/sections/ServicePricingSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-23",
+        "summary": "Visually highlight “Best Value” packages within the Service Pricing section using a clear badge/label that says “Best Value” and a stronger visual treatment (e.g., accent border/background) while keeping the overall design professional.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/sections/ServicePricingSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/sections/ServicePricingSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-24",
+        "summary": "Integrate the new “Service Pricing” section into the existing single-page flow by adding a dedicated React section component (e.g., in the same sections folder) and rendering it from the main page composition so it appears after the existing Services section and before the next section in the current flow.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/components/Header.tsx",
+          "frontend/src/components/Footer.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/components/Header.tsx",
+          "frontend/src/components/Footer.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/App.tsx",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/Header.tsx",
+    "frontend/src/components/sections/ServicePricingSection.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

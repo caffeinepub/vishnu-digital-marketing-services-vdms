@@ -1,0 +1,19 @@
+{
+  "frontend/src/App.tsx": "Main application component that composes all sections including the new ServicePricingSection between ServicesSection and WhyChooseUsSection, with Header and Footer, implementing smooth scroll navigation and displaying authentication errors inline when they occur.",
+  "frontend/src/components/Header.tsx": "Sticky header component with VDMS logo, responsive navigation menu with smooth scroll links including new \"Service Pricing\" link, and mobile hamburger menu.",
+  "frontend/src/components/sections/HeroSection.tsx": "Hero section with tagline \"Grow Your Business with Smart Digital Marketing\", CTA button, and decorative background elements.",
+  "frontend/src/components/sections/AboutSection.tsx": "About section describing VDMS services with feature cards highlighting targeted approach, growth focus, and client success.",
+  "frontend/src/components/sections/ServicesSection.tsx": "Services section displaying five service offerings (Social Media Marketing, Facebook & Instagram Ads, Website Design, Lead Generation, SEO Services) in a responsive grid.",
+  "frontend/src/components/sections/WhyChooseUsSection.tsx": "Why Choose Us section showcasing four key benefits (Experienced Team, Affordable Pricing, Fast Results, Customer Support) with icons and descriptions.",
+  "frontend/src/components/sections/ContactSection.tsx": "Contact section with phone/email display and validated contact form that submits to backend, showing success state after submission.",
+  "frontend/src/components/Footer.tsx": "Footer component with company info, quick links including \"Service Pricing\", contact details, social media icons, copyright, and Caffeine.ai attribution.",
+  "frontend/src/hooks/useContactForm.ts": "Custom hook managing contact form state, validation, submission to backend via submitInquiry, and success/error handling.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching inquiries from backend (getAllInquiries and getInquiryById).",
+  "frontend/src/index.css": "Global styles with blue and orange OKLCH color system for light/dark modes, custom fonts (Inter, Poppins), and smooth scroll behavior.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended blue/orange color palette, custom fonts, border radius, shadows, and animations.",
+  "frontend/index.html": "HTML entry point with meta tags, favicon, and Google Fonts preload for Inter and Poppins fonts.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Internet Identity provider hook that resolves the identity provider URL from config or Vite environment variables (VITE_II_URL), with graceful error handling for missing configuration.",
+  "frontend/src/env.d.ts": "TypeScript type definitions for Vite environment variables, specifically defining VITE_II_URL for Internet Identity configuration.",
+  "frontend/src/main.tsx": "Application entry point with QueryClient, InternetIdentityProvider, and error boundary wrapper that displays configuration errors gracefully instead of blank screens.",
+  "frontend/src/components/sections/ServicePricingSection.tsx": "New pricing section component displaying 6 service categories (Social Media Marketing, Paid Advertising, Website Services, SEO Services, Lead Generation, Branding & Design) with INR pricing in modern cards, category icons, and \"Best Value\" badges on selected packages."
+}

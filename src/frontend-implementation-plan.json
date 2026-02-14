@@ -1,0 +1,95 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add VDMS Service Pricing section with INR pricing cards",
+  "requirements": [
+    {
+      "id": "REQ-20",
+      "summary": "Create a new responsive “Service Pricing” section with modern pricing cards/tables in INR (₹) and clean blue/orange themed styling.",
+      "acceptanceCriteria": [
+        "A new “Service Pricing” section is visible on the page with a clear section heading in English.",
+        "All prices are displayed with the ₹ symbol and formatted consistently (e.g., ₹3,000).",
+        "The layout uses modern card/table styling consistent with the existing blue/orange theme and works well on mobile (single-column) and desktop (multi-column).",
+        "No horizontal scrolling occurs on common mobile widths (e.g., 360px)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/ServicePricingSection.tsx",
+          "operation": "create",
+          "description": "Add a new single-page React section component with id=\"service-pricing\" and a clean, mobile-first card/table layout (Tailwind grid, theme tokens, and spacing) that matches the existing blue/orange look and avoids horizontal overflow on small screens."
+        }
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "summary": "Render all 6 pricing categories and their line items exactly as provided (name + price + qualifier).",
+      "acceptanceCriteria": [
+        "All 6 categories are present as distinct groupings in the UI.",
+        "Each listed line item appears with the exact service name text and the exact price text/qualifier as provided (including “/month”, “(One Time)”, “Starting”, and “per design”).",
+        "No additional services/prices are added and none are omitted."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/ServicePricingSection.tsx",
+          "operation": "modify",
+          "description": "Define the pricing content as a static in-component data structure and render it into 6 distinct category groupings, ensuring the service name strings and price strings/qualifiers match the BuildRequest text exactly (including ₹ symbol and punctuation/casing)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-22",
+      "summary": "Add category-level and/or per-line icons using the existing lucide-react icon approach, styled with primary/secondary theme colors.",
+      "acceptanceCriteria": [
+        "Each category (or each pricing card/table) includes a visible icon.",
+        "Icons use theme colors (primary/secondary) consistent with the rest of the site."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/ServicePricingSection.tsx",
+          "operation": "modify",
+          "description": "Import and use lucide-react icons for each category (and optionally line items) and style them using existing theme classes (e.g., text-primary/text-secondary and matching soft background containers) to align with the current icon treatment in other sections."
+        }
+      ]
+    },
+    {
+      "id": "REQ-23",
+      "summary": "Highlight at least one “Best Value” package with a “Best Value” badge and stronger, theme-consistent visual treatment that remains readable in light/dark modes.",
+      "acceptanceCriteria": [
+        "At least one pricing option is clearly marked with a “Best Value” badge.",
+        "The “Best Value” styling is visually distinct but consistent with the site theme and remains readable in both light and dark modes if supported by the site."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/ServicePricingSection.tsx",
+          "operation": "modify",
+          "description": "Add a “Best Value” badge/label to at least one specific pricing option and apply a stronger visual style (e.g., accent border, subtle gradient/filled header, and/or glow) using existing theme variables/classes so it stays legible in both light and dark modes."
+        }
+      ]
+    },
+    {
+      "id": "REQ-24",
+      "summary": "Integrate the Service Pricing section into the existing single-page flow immediately after Services and before the next section.",
+      "acceptanceCriteria": [
+        "The Service Pricing section appears on the live page directly after the Services section without breaking existing sections.",
+        "The page builds successfully with no TypeScript errors."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the new ServicePricingSection directly after <ServicesSection /> and before the next section in the current single-page composition (no routing)."
+        },
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Add a new smooth-scroll navigation item pointing to #service-pricing and place it after “Services” to match the new section order in the single-page flow."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Include “Service Pricing” in the Quick Links list so users can jump to the new #service-pricing section within the existing single-page layout."
+        }
+      ]
+    }
+  ]
+}

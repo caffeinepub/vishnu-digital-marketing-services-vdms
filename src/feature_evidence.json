@@ -1,0 +1,97 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-new-single-page-section-titled-service-pricing-that-presents-vdms-service-prices-in-indian-rupees-using-modern-pricing-cards-tables-a-clean-layout-and-a-fully-mobile-friendly-responsive-design",
+      "featureTitle": "Create a new single-page section titled “Service Pricing” that presents VDMS service prices in Indian Rupees (₹) using modern pricing cards/tables, a clean layout, and a fully mobile-friendly responsive design.",
+      "files": [
+        "frontend/src/components/sections/ServicePricingSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-20"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-in-the-service-pricing-section-render-the-following-categories-and-line-items-exactly-service-name-price-billing-qualifier-where-provided-1-social-media-marketing-facebook-page-management-3-000-month-instagram-page-management-3-000-month-facebook-instagram-combo-5-000-month-content-creation-10-posts-2-000-month-2-paid-advertising-facebook-ads-setup-1-500-one-time-facebook-ads-management-3-000-month-google-ads-setup-2-000-one-time-google-ads-management-4-000-month-3-website-services-basic-business-website-7-000-professional-website-12-000-landing-page-3-000-e-commerce-website-20-000-starting-4-seo-services-basic-seo-5-000-month-standard-seo-8-000-month-advanced-seo-12-000-month-local-seo-3-000-month-5-lead-generation-facebook-lead-campaign-3-500-month-whatsapp-lead-campaign-4-000-month-call-lead-campaign-5-000-month-6-branding-design-logo-design-1-500-social-media-post-design-1-200-10-posts-banner-design-500-per-design",
+      "featureTitle": "In the “Service Pricing” section, render the following categories and line items exactly (service name + price + billing qualifier where provided):\n\n1) Social Media Marketing\n- Facebook Page Management – ₹3,000/month\n- Instagram Page Management – ₹3,000/month\n- Facebook + Instagram Combo – ₹5,000/month\n- Content Creation (10 Posts) – ₹2,000/month\n\n2) Paid Advertising\n- Facebook Ads Setup – ₹1,500 (One Time)\n- Facebook Ads Management – ₹3,000/month\n- Google Ads Setup – ₹2,000 (One Time)\n- Google Ads Management – ₹4,000/month\n\n3) Website Services\n- Basic Business Website – ₹7,000\n- Professional Website – ₹12,000\n- Landing Page – ₹3,000\n- E-commerce Website – ₹20,000 Starting\n\n4) SEO Services\n- Basic SEO – ₹5,000/month\n- Standard SEO – ₹8,000/month\n- Advanced SEO – ₹12,000/month\n- Local SEO – ₹3,000/month\n\n5) Lead Generation\n- Facebook Lead Campaign – ₹3,500/month\n- WhatsApp Lead Campaign – ₹4,000/month\n- Call Lead Campaign – ₹5,000/month\n\n6) Branding & Design\n- Logo Design – ₹1,500\n- Social Media Post Design – ₹1,200 (10 Posts)\n- Banner Design – ₹500 per design",
+      "files": [
+        "frontend/src/components/sections/ServicePricingSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-21"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-appropriate-icons-to-the-pricing-ui-category-level-icons-and-or-per-line-icons-using-the-existing-icon-approach-e-g-lucide-react-and-style-them-to-match-the-existing-blue-orange-theme-primary-secondary",
+      "featureTitle": "Add appropriate icons to the pricing UI (category-level icons and/or per-line icons) using the existing icon approach (e.g., lucide-react) and style them to match the existing blue/orange theme (primary/secondary).",
+      "files": [
+        "frontend/src/components/sections/ServicePricingSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-22"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-visually-highlight-best-value-packages-within-the-service-pricing-section-using-a-clear-badge-label-that-says-best-value-and-a-stronger-visual-treatment-e-g-accent-border-background-while-keeping-the-overall-design-professional",
+      "featureTitle": "Visually highlight “Best Value” packages within the Service Pricing section using a clear badge/label that says “Best Value” and a stronger visual treatment (e.g., accent border/background) while keeping the overall design professional.",
+      "files": [
+        "frontend/src/components/sections/ServicePricingSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-23"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-integrate-the-new-service-pricing-section-into-the-existing-single-page-flow-by-adding-a-dedicated-react-section-component-e-g-in-the-same-sections-folder-and-rendering-it-from-the-main-page-composition-so-it-appears-after-the-existing-services-section-and-before-the-next-section-in-the-current-flow",
+      "featureTitle": "Integrate the new “Service Pricing” section into the existing single-page flow by adding a dedicated React section component (e.g., in the same sections folder) and rendering it from the main page composition so it appears after the existing Services section and before the next section in the current flow.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/Header.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-24"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
